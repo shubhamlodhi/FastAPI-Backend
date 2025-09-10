@@ -1,0 +1,22 @@
+# Core
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# Data validation
+pydantic
+pydantic-settings==2.2.1
+
+# For environment variables
+python-dotenv==1.0.1
+
+# (Optional) for auth / passwords
+passlib[bcrypt]==1.7.4
+
+# (Optional) for CORS if frontend needs it
+starlette==0.37.2
+
+#ORM
+sqlalchemy==2.0.25     # future DB
+
+#openai
+openai

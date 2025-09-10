@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv
+.env
+
+# Git files
+.git
+.gitignore
+
+# IDE / OS files
+.vscode
+.DS_Store
